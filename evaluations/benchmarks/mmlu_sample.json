@@ -1,0 +1,122 @@
+[
+  {
+    "subject": "abstract_algebra",
+    "question": "Find the degree for the given field extension Q(sqrt(2), sqrt(3)) over Q.",
+    "choices": [
+      "0",
+      "4",
+      "2",
+      "6"
+    ],
+    "answer": "B",
+    "answer_idx": 1
+  },
+  {
+    "subject": "abstract_algebra",
+    "question": "The symmetric group S_3 has how many elements?",
+    "choices": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": "C",
+    "answer_idx": 2
+  },
+  {
+    "subject": "clinical_knowledge",
+    "question": "What size of cannula would you use in a patient who needed a rapid blood transfusion (as of 2020 guidance)?",
+    "choices": [
+      "14 gauge",
+      "16 gauge",
+      "18 gauge",
+      "20 gauge"
+    ],
+    "answer": "A",
+    "answer_idx": 0
+  },
+  {
+    "subject": "clinical_knowledge",
+    "question": "The oxygen-carrying capacity of the blood is affected by",
+    "choices": [
+      "serum albumin",
+      "hemoglobin",
+      "white cell count",
+      "platelet count"
+    ],
+    "answer": "B",
+    "answer_idx": 1
+  },
+  {
+    "subject": "computer_science",
+    "question": "What is the running time of the following Python function: def f(n): return 1 if n <= 1 else f(n-1) + f(n-2)?",
+    "choices": [
+      "O(n)",
+      "O(n log n)",
+      "O(2^n)",
+      "O(n^2)"
+    ],
+    "answer": "C",
+    "answer_idx": 2
+  },
+  {
+    "subject": "computer_science",
+    "question": "A hash table of length 10 uses open addressing with hash function h(k)=k mod 10, and linear probing. After inserting 6 values into an empty hash table, the table is as shown below: [_, _, _, _, _, _, _, 9, _, _]. Which of the following is a possible set of keys?",
+    "choices": [
+      "{9}",
+      "{9, 99}",
+      "{9, 19, 29, 39, 49, 59}",
+      "{9, 99, 999, 9999, 99999, 999999}"
+    ],
+    "answer": "C",
+    "answer_idx": 2
+  },
+  {
+    "subject": "high_school_mathematics",
+    "question": "If $2^8 = 4^x$, what is $x$?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": "B",
+    "answer_idx": 1
+  },
+  {
+    "subject": "high_school_mathematics",
+    "question": "What is the area of a square inscribed in a circle of radius 5?",
+    "choices": [
+      "25",
+      "50",
+      "75",
+      "100"
+    ],
+    "answer": "B",
+    "answer_idx": 1
+  },
+  {
+    "subject": "professional_law",
+    "question": "A defendant was charged with murder. Which of the following would be the best defense to a charge of murder?",
+    "choices": [
+      "The defendant was provoked into a rage by the victim.",
+      "The defendant had consumed alcohol prior to the crime.",
+      "The defendant did not intend to kill the victim.",
+      "The defendant believed the victim was going to attack him."
+    ],
+    "answer": "C",
+    "answer_idx": 2
+  },
+  {
+    "subject": "world_religions",
+    "question": "The Five Pillars of Islam do not include",
+    "choices": [
+      "Salat",
+      "Zakat",
+      "Jihad",
+      "Sawm"
+    ],
+    "answer": "C",
+    "answer_idx": 2
+  }
+]

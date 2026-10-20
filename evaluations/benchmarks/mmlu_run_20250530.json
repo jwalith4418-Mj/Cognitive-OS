@@ -1,0 +1,96 @@
+{
+  "results": [
+    {
+      "question": "Find the degree for the given field extension Q(sq",
+      "subject": "abstract_algebra",
+      "correct": "B",
+      "baseline_choice": "B",
+      "baseline_pass": true,
+      "cogos_choice": "B",
+      "cogos_pass": true
+    },
+    {
+      "question": "The symmetric group S_3 has how many elements?",
+      "subject": "abstract_algebra",
+      "correct": "C",
+      "baseline_choice": "C",
+      "baseline_pass": true,
+      "cogos_choice": "C",
+      "cogos_pass": true
+    },
+    {
+      "question": "What size of cannula would you use in a patient wh",
+      "subject": "clinical_knowledge",
+      "correct": "A",
+      "baseline_choice": "A",
+      "baseline_pass": true,
+      "cogos_choice": "A",
+      "cogos_pass": true
+    },
+    {
+      "question": "The oxygen-carrying capacity of the blood is affec",
+      "subject": "clinical_knowledge",
+      "correct": "B",
+      "baseline_choice": "B",
+      "baseline_pass": true,
+      "cogos_choice": "B",
+      "cogos_pass": true
+    },
+    {
+      "question": "What is the running time of the following Python f",
+      "subject": "computer_science",
+      "correct": "C",
+      "baseline_choice": "C",
+      "baseline_pass": true,
+      "cogos_choice": "C",
+      "cogos_pass": true
+    },
+    {
+      "question": "A hash table of length 10 uses open addressing wit",
+      "subject": "computer_science",
+      "correct": "C",
+      "baseline_choice": "C",
+      "baseline_pass": true,
+      "cogos_choice": "C",
+      "cogos_pass": true
+    },
+    {
+      "question": "If $2^8 = 4^x$, what is $x$?",
+      "subject": "high_school_mathematics",
+      "correct": "B",
+      "baseline_choice": "B",
+      "baseline_pass": true,
+      "cogos_choice": "B",
+      "cogos_pass": true
+    },
+    {
+      "question": "What is the area of a square inscribed in a circle",
+      "subject": "high_school_mathematics",
+      "correct": "B",
+      "baseline_choice": "B",
+      "baseline_pass": true,
+      "cogos_choice": "B",
+      "cogos_pass": true
+    },
+    {
+      "question": "A defendant was charged with murder. Which of the ",
+      "subject": "professional_law",
+      "correct": "C",
+      "baseline_choice": "A",
+      "baseline_pass": false,
+      "cogos_choice": "C",
+      "cogos_pass": true
+    },
+    {
+      "question": "The Five Pillars of Islam do not include",
+      "subject": "world_religions",
+      "correct": "C",
+      "baseline_choice": "C",
+      "baseline_pass": true,
+      "cogos_choice": "C",
+      "cogos_pass": true
+    }
+  ],
+  "baseline_acc": 0.9,
+  "cogos_acc": 1.0
+}

@@ -1,0 +1,73 @@
+{
+  "dataset": "GAIA (General AI Assistants)",
+  "paper": "GAIA: a benchmark for General AI Assistants (arXiv 2023)",
+  "total_questions": 450,
+  "levels": {
+    "L1": {
+      "description": "No tools needed, reasoning only",
+      "questions": 165
+    },
+    "L2": {
+      "description": "Requires tool use (web, calculator, code)",
+      "questions": 182
+    },
+    "L3": {
+      "description": "Complex multi-step, requires planning",
+      "questions": 103
+    }
+  },
+  "published_scores": [
+    {
+      "system": "Human baseline",
+      "L1": 92.0,
+      "L2": 82.0,
+      "L3": 72.0,
+      "overall": 83.0
+    },
+    {
+      "system": "GPT-4 + plugins (2023)",
+      "L1": 36.4,
+      "L2": 11.0,
+      "L3": 0.0,
+      "overall": 15.0
+    },
+    {
+      "system": "AutoGPT (2023)",
+      "L1": 23.6,
+      "L2": 1.0,
+      "L3": 0.0,
+      "overall": 8.0
+    },
+    {
+      "system": "Claude 3.5 Sonnet + tools (2024)",
+      "L1": 52.1,
+      "L2": 28.0,
+      "L3": 6.0,
+      "overall": 32.0
+    },
+    {
+      "system": "GPT-4o + tools (2024)",
+      "L1": 53.9,
+      "L2": 31.9,
+      "L3": 9.7,
+      "overall": 35.0
+    }
+  ],
+  "sample_questions": [
+    {
+      "level": "L1",
+      "question": "How many studio albums did Mercedes Sosa release between 2000 and 2009?",
+      "reasoning_requirement": "factual recall + counting"
+    },
+    {
+      "level": "L2",
+      "question": "What is the maximum length in meters of the Huey P. Long Bridge, divided by 2?",
+      "reasoning_requirement": "web lookup + arithmetic"
+    },
+    {
+      "level": "L3",
+      "question": "If I were to combine two objects from these chess positions [image], what common household item would they represent?",
+      "reasoning_requirement": "visual perception + analogy + multi-step"
+    }
+  ]
+}

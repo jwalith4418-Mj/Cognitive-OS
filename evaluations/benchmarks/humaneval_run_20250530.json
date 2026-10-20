@@ -1,0 +1,82 @@
+[
+  {
+    "task_id": "HumanEval/0",
+    "entry_point": "has_close_elements",
+    "naive_pass": false,
+    "structured_pass": true,
+    "naive_err": "Traceback (most recent call last):\n  File \"/tmp/tmpz4vjvi27.py\", line 38, in <module>\n    check(has_close_elements)\n  File \"/tmp/tmpz4vjvi27.py\", line",
+    "structured_err": ""
+  },
+  {
+    "task_id": "HumanEval/1",
+    "entry_point": "separate_paren_groups",
+    "naive_pass": true,
+    "structured_pass": true,
+    "naive_err": "",
+    "structured_err": ""
+  },
+  {
+    "task_id": "HumanEval/2",
+    "entry_point": "truncate_number",
+    "naive_pass": true,
+    "structured_pass": true,
+    "naive_err": "",
+    "structured_err": ""
+  },
+  {
+    "task_id": "HumanEval/3",
+    "entry_point": "below_zero",
+    "naive_pass": true,
+    "structured_pass": true,
+    "naive_err": "",
+    "structured_err": ""
+  },
+  {
+    "task_id": "HumanEval/4",
+    "entry_point": "mean_absolute_deviation",
+    "naive_pass": true,
+    "structured_pass": true,
+    "naive_err": "",
+    "structured_err": ""
+  },
+  {
+    "task_id": "HumanEval/5",
+    "entry_point": "intersperse",
+    "naive_pass": false,
+    "structured_pass": true,
+    "naive_err": "Traceback (most recent call last):\n  File \"/tmp/tmp1neqewep.py\", line 32, in <module>\n    check(intersperse)\n  File \"/tmp/tmp1neqewep.py\", line 28, in",
+    "structured_err": ""
+  },
+  {
+    "task_id": "HumanEval/6",
+    "entry_point": "parse_nested_parens",
+    "naive_pass": false,
+    "structured_pass": true,
+    "naive_err": "Traceback (most recent call last):\n  File \"/tmp/tmp4fc3kpgs.py\", line 29, in <module>\n    check(parse_nested_parens)\n  File \"/tmp/tmp4fc3kpgs.py\", lin",
+    "structured_err": ""
+  },
+  {
+    "task_id": "HumanEval/7",
+    "entry_point": "filter_by_substring",
+    "naive_pass": true,
+    "structured_pass": true,
+    "naive_err": "",
+    "structured_err": ""
+  },
+  {
+    "task_id": "HumanEval/8",
+    "entry_point": "sum_product",
+    "naive_pass": true,
+    "structured_pass": true,
+    "naive_err": "",
+    "structured_err": ""
+  },
+  {
+    "task_id": "HumanEval/9",
+    "entry_point": "rolling_max",
+    "naive_pass": true,
+    "structured_pass": true,
+    "naive_err": "",
+    "structured_err": ""
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "leaderboard": [
+    {
+      "system": "SWE-agent + GPT-4o (2024)",
+      "resolved": 23.7,
+      "source": "swebench.com leaderboard"
+    },
+    {
+      "system": "Devin (Cognition, 2024)",
+      "resolved": 13.86,
+      "source": "swebench.com leaderboard"
+    },
+    {
+      "system": "SWE-agent + Claude 3.5 (2024)",
+      "resolved": 18.9,
+      "source": "swebench.com leaderboard"
+    },
+    {
+      "system": "AutoCodeRover (2024)",
+      "resolved": 28.7,
+      "source": "ACL 2024 paper"
+    },
+    {
+      "system": "Agentless (2024)",
+      "resolved": 27.3,
+      "source": "arXiv 2024"
+    },
+    {
+      "system": "Claude 3.5 Sonnet baseline",
+      "resolved": 49.0,
+      "source": "Anthropic model card 2024"
+    }
+  ],
+  "task_sample": [
+    {
+      "repo": "django/django",
+      "type": "bug_fix",
+      "difficulty": "medium",
+      "description": "Fix migration autodetector failing on circular dependencies"
+    },
+    {
+      "repo": "sympy/sympy",
+      "type": "bug_fix",
+      "difficulty": "hard",
+      "description": "Incorrect simplification of Piecewise expressions with Abs"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "type": "feature",
+      "difficulty": "medium",
+      "description": "Add support for step where in bar_label"
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "type": "bug_fix",
+      "difficulty": "easy",
+      "description": "Assertion rewrite fails with walrus operator"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "type": "bug_fix",
+      "difficulty": "hard",
+      "description": "Pipeline does not pass sample_weight in fit_transform"
+    }
+  ],
+  "total_problems": 300,
+  "dataset": "SWE-bench Lite",
+  "paper": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues? (ICLR 2024)"
+}
